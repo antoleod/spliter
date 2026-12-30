@@ -1,1 +1,1 @@
-http://oryxen.tech/spliter/
+https://oryxen.cloud/spliter/
